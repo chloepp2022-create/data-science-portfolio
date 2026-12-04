@@ -19,3 +19,8 @@ Usual part-time work was 6.01 percentage points less common in the high-exposure
 [View the Team 04 semester project](https://github.com/DM042/CISC7204-Class-A-Team-04)
 
 [View the personal project documentation and analysis](https://github.com/chloepp2022-create/data-science-project/tree/main/semester-project)
+
+## CISC7204 coursework
+
+- [Assignment 01 — Data analysis and regression](https://github.com/chloepp2022-create/data-science-portfolio/tree/main/bonus/assignment-01)
+- [Assignment 02 — Data visualization and dashboards](https://github.com/chloepp2022-create/data-science-portfolio/tree/main/bonus/assignment-02)
